@@ -1,0 +1,77 @@
+.account-page {
+  min-height: calc(100vh - 140px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background: #f8f3ef;
+}
+
+.account-card {
+  width: 100%;
+  max-width: 540px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(59, 22, 4, 0.12);
+  padding: 40px;
+}
+
+.account-card h1 {
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+.account-card p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.account-details {
+  margin-top: 25px;
+  display: grid;
+  gap: 16px;
+}
+
+.account-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #faf6f4;
+}
+
+.account-details span {
+  color: #8f7b6c;
+  font-size: 14px;
+}
+
+.account-details p {
+  margin: 0;
+  font-size: 18px;
+  color: #3d2c21;
+}
+
+.account-section {
+  margin-top: 30px;
+}
+
+.account-section h2 {
+  margin-bottom: 10px;
+}
+
+.account-cta {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 24px;
+  color: white;
+  background: tomato;
+  border-radius: 50px;
+  text-decoration: none;
+}
+
+@media (max-width: 680px) {
+  .account-card {
+    padding: 30px 20px;
+  }
+}
